@@ -1,4 +1,4 @@
-IMAGE AND VIDEO PROCESSING
+**IMAGE AND VIDEO PROCESSING**
 ASSIGNMENT-1
 Features
 Read, display, and write an image
